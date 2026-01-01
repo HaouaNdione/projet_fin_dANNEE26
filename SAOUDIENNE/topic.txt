@@ -1,0 +1,3 @@
+Page de connexion
+Quand tu te connectes en tant user tu peux choisir des taches
+Et quand tu te connectes en tant qu’admin tu peux creer des taches tu peux voir la listes des utilisateurs et la liste des taches tu peux aussi ajouter des taches
